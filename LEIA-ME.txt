@@ -1,0 +1,21 @@
+QUALISOL ENERGIA SOLAR LTDA — SITE HTML/CSS/BOOTSTRAP
+
+Arquivos:
+- index.html: página principal em uma única página com seções.
+- sobre.html: página institucional separada.
+- politica-privacidade.html: política de privacidade separada.
+- termos-uso.html: termos de uso separados.
+- styles.css: estilos personalizados.
+- script.js: ano automático e formulário que prepara e-mail via mailto.
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie todos os arquivos mantendo-os na mesma pasta/estrutura.
+
+Importante:
+- Bootstrap 5, Bootstrap Icons e Google Fonts são carregados por CDN; é necessária conexão à internet.
+- As imagens principais usam URLs do Unsplash. Verifique a licença/termos aplicáveis às imagens específicas antes da publicação comercial e mantenha registro das fontes. Você também pode substituir os links por imagens que você enviar ou por arquivos com licença verificada.
+- O formulário não envia dados para um servidor: ele abre o aplicativo de e-mail do visitante usando mailto. Para captar leads de verdade, será necessário integrar um backend ou serviço de formulários e atualizar a política de privacidade.
+- A Política de Privacidade e os Termos de Uso são modelos iniciais e devem ser revisados para corresponder às práticas reais e receber validação jurídica.
+- Antes de anunciar no Google Ads, confirme que os dados, serviços descritos, contatos e páginas legais estão corretos e publicados. Adicione uma política de cookies/consentimento se instalar ferramentas de analytics ou publicidade que o exijam.
